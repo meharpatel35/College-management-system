@@ -1,0 +1,20 @@
+{
+  "name": "chanakya-institute-of-technology-system",
+  "version": "1.0.0",
+  "description": "Complete College Management System for Chanakya Institute of Technology",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "nodemon server/server.js",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": ["college", "erp", "management-system", "chanakya", "cit"],
+  "author": "Chanakya Institute of Technology",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.3"
+  }
+}
